@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills Section</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background-color: #020b26;
+        overflow-x: hidden;
+        min-height: 100vh;
+    }
+
+    body,
+    .logo,
+    .moon i,
+    .experience,
+    .experience-box,
+    .skill h4,
+    .skill small,
+    .bottom-menu a {
+        transition: 0.5s;
+    }
+
+    nav {
+        width: 100%;
+        padding: 25px 10%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    body.light {
+        background-color: white;
+        color: black;
+    }
+
+    .logo {
+        color: white;
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .moon i {
+        color: white;
+        font-size: 22px;
+        cursor: pointer;
+    }
+
+    .experience {
+        width: 100%;
+        min-height: 100vh;
+        margin-top: -65px;
+        padding: 100px 10%;
+        text-align: center;
+        color: white;
+    }
+
+    .experience h5 {
+        color: #8b8eff;
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .experience h2 {
+        font-size: 40px;
+        margin-bottom: 60px;
+    }
+
+    .experience-container {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    .experience-box {
+        width: 500px;
+        background-color: #111827;
+        border-radius: 20px;
+        padding: 40px;
+        transition: 0.4s;
+    }
+
+    .experience-box:hover {
+        transform: translateY(-10px);
+    }
+
+    .experience-box h3 {
+        margin-bottom: 35px;
+        color: #bfc7ff;
+    }
+
+
+    .experience-content {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .skill {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        text-align: left;
+    }
+
+    .skill i {
+        color: #8b8eff;
+        margin-top: 5px;
+    }
+
+    .skill h4 {
+        font-size: 18px;
+        margin-bottom: 4px;
+    }
+
+    .skill small {
+        color: #bfc7ff;
+    }
+
+    .hero {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 50px 0;
+        color: white;
+    }
+
+    .bottom-menu {
+        width: 260px;
+        height: 55px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(10px);
+        border-radius: 40px;
+        position: fixed;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .bottom-menu a {
+        color: white;
+        text-decoration: none;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .bottom-menu a:hover {
+        color: #8b8eff;
+        transform: translateY(-5px);
+    }
+
+    body.light {
+        background-color: white;
+        color: black;
+    }
+
+    body.light .logo {
+        color: black;
+    }
+
+    body.light .moon i {
+        color: black;
+    }
+
+    body.light .experience {
+        color: black;
+    }
+
+    body.light .experience-box {
+        background: rgba(0, 0, 0, 0.08);
+    }
+
+    body.light .experience-box h3 {
+        color: black;
+    }
+
+    body.light .skill h4 {
+        color: black;
+    }
+
+    body.light .skill small {
+        color: #444;
+    }
+
+    body.light .bottom-menu a {
+        color: black;
+    }
+
+    @media(max-width:768px) {
+
+        .experience h2 {
+            font-size: 35px;
+        }
+
+        .experience-box {
+            width: 100%;
+        }
+
+        .experience-content {
+            grid-template-columns: 1fr;
+        }
+
+    }
+</style>
+
+<body>
+
+    <nav>
+
+        <div class="logo">Anas</div>
+
+        <div class="moon">
+            <i class="fa-regular fa-moon"></i>
+        </div>
+
+    </nav>
+
+    <section class="experience">
+
+        <h5>My Abilities</h5>
+
+        <h2>My Skills</h2>
+
+        <div class="experience-container">
+
+            <div class="experience-box">
+
+                <h3>Frontend Developer</h3>
+
+                <div class="experience-content">
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>HTML</h4>
+                            <small>Advanced</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>CSS</h4>
+                            <small>Advanced</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>JavaScript</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Bootstrap</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Git</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>React</h4>
+                            <small>Learning</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="experience-box">
+
+                <h3>Backend Developer</h3>
+
+                <div class="experience-content">
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Node.js</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Express.js</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>MongoDB</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>Mongoose</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>JWT</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <div>
+                            <h4>REST API</h4>
+                            <small>Intermediate</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="hero">
+
+        <div class="bottom-menu">
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
+            </a>
+
+            <a href="about.html">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+            <a href="skills.html">
+                <i class="fa-regular fa-file"></i>
+            </a>
+
+            <a href="">
+                <i class="fa-solid fa-briefcase"></i>
+            </a>
+
+            <a href="contact.html">
+                <i class="fa-regular fa-envelope"></i>
+            </a>
+
+        </div>
+    </section>
+
+    <script>
+        const moon = document.querySelector(".moon i");
+
+        moon.addEventListener("click", () => {
+            document.body.classList.toggle("light");
+        });
+    </script>
+</body>
+
+</html>
